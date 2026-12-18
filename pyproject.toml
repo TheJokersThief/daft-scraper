@@ -10,18 +10,18 @@ readme = "README.md"
 daft = 'daft_scraper.cli:main'
 
 [tool.poetry.dependencies]
-python = "^3.7"
+python = ">=3.11.5,<4.0"
 beautifulsoup4 = "^4.9.3"
-requests = "^2.25.0"
+requests = "^2.33.0"
 typer = "^0.3.2"
-marshmallow = "^3.9.1"
+marshmallow = "^3.26.2"
 tabulate = "^0.8.7"
-urllib3 = "^1.26.2"
+urllib3 = "^2.8.0"
 
-[tool.poetry.dev-dependencies]
-flake8 = "^3.8.4"
-pylint = "^2.6.0"
-pytest = "*"
+[tool.poetry.group.dev.dependencies]
+flake8 = "^7.0"
+pylint = "^4.0.9"
+pytest = "^9.0.3"
 pytest-cov = "*"
 mock = "*"
 
