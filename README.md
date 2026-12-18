@@ -1,5 +1,10 @@
 # daft-scraper
 
+> [!WARNING]
+> **This library does not work and is no longer maintained.**
+> Daft.ie now uses a Cloudflare bot check. Requests from this library get an HTTP 403 response, so searches and listing lookups fail.
+> This repository is archived.
+
 A python library for scraping housing data from Daft.ie.
 
 _Inspired by the wonderful [daftlistings library](https://github.com/AnthonyBloomer/daftlistings)._
