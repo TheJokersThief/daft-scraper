@@ -4,7 +4,7 @@ A python library for scraping housing data from Daft.ie.
 
 _Inspired by the wonderful [daftlistings library](https://github.com/AnthonyBloomer/daftlistings)._
 
-[![TheJokersThief](https://circleci.com/gh/TheJokersThief/daft-scraper.svg?style=svg)](<LINK>)
+[![CI](https://github.com/TheJokersThief/daft-scraper/actions/workflows/ci.yml/badge.svg)](https://github.com/TheJokersThief/daft-scraper/actions/workflows/ci.yml)
 
 - [daft-scraper](#daft-scraper)
 - [Install](#install)
